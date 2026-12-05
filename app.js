@@ -90,7 +90,7 @@ function render() {
     const emptyMessages = {
       all: '還沒有任何待辦事項,新增一個吧!',
       active: '沒有未完成的待辦事項。',
-      completed: '沒有已完成的待辦事項。',
+      completed: '目前沒有已完成事項。切換至「全部」或「未完成」可查看未完成項目；項目不會因篩選而刪除。',
     };
     emptyState.textContent = emptyMessages[currentFilter];
   }
